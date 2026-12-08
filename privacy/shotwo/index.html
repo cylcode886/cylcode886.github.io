@@ -41,6 +41,7 @@
 <section>
 <h2>2. Face data and how it is used</h2>
 <p>ShoTwo uses Apple Vision and bundled MediaPipe models to locate faces, estimate facial landmarks, and identify skin areas in your selected photo. It uses these results to let you select a face and apply features such as skin retouching and facial adjustments. Analysis and editing take place on your device. ShoTwo does not upload photos or facial analysis results to us or to third parties. It does not use face data to identify people, build profiles, serve ads, track users, or train models.</p>
+<p>Before the first face analysis in an editing session, ShoTwo explains how it uses face data and asks for your consent. If you cancel, the selected photo is not imported or analyzed. Closing and reopening the app requires consent again.</p>
 </section>
 <section>
 <h2>3. Storage, retention and deletion</h2>
@@ -50,13 +51,20 @@
 <section>
 <h2>4. Saving an edited copy</h2>
 <p>When you choose to save, ShoTwo may ask for permission to add photos to your library. The edited photo is saved as a new copy, leaving the original unchanged. If you deny this permission, you can still edit, but ShoTwo cannot save the copy to Photos. You can change that permission in iOS or iPadOS Settings.</p>
+<p>In builds with ads enabled, ShoTwo may display an interstitial after preparing a copy and before adding it to Photos. If an ad is displayed, saving resumes after you close it. If no ad is available, the app continues saving. If you leave or quit the app during the ad, the pending save is canceled.</p>
 </section>
 <section>
 <h2>5. MediaPipe and service data</h2>
-<p>ShoTwo uses MediaPipe Tasks to process images locally. Google states that MediaPipe Tasks APIs may send API usage and performance metrics to Google to operate and improve the SDK. These metrics are separate from the selected photo and on-device facial analysis results. See the <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details. ShoTwo does not require an account, show ads, or use cross-app tracking.</p>
+<p>ShoTwo uses MediaPipe Tasks to process images locally. Google states that MediaPipe Tasks APIs may send API usage and performance metrics to Google to operate and improve the SDK. These metrics are separate from the selected photo and on-device facial analysis results. See the <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks Privacy Notice</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for details. ShoTwo does not require a ShoTwo account.</p>
 </section>
 <section>
-<h2>6. Support and your choices</h2>
+<h2>6. Advertising and privacy choices</h2>
+<p>Builds with ads enabled use Google AdMob and Google’s User Messaging Platform (UMP). Ad personalization is disabled and ShoTwo does not request access to Apple’s advertising identifier (IDFA). Google may process IP addresses, approximate location inferred from IP, other device identifiers, ad impressions and interactions, app interactions, and crash, performance or other diagnostic data. Google may receive these data directly to show and measure ads, manage privacy choices, maintain the service and prevent fraud. ShoTwo does not send the selected photos or face analysis results to the ads or consent SDKs.</p>
+<p>Where applicable, UMP presents a privacy message. When the Privacy and Ads menu shows Ad privacy choices, you can reopen it to change your choice. You can also report the last displayed ad by email from that menu. A report may include the ad response ID and the information you choose to send.</p>
+<p>See <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK data disclosure</a> and <a href="https://policies.google.com/technologies/retention">Google’s data retention policy</a>.</p>
+</section>
+<section>
+<h2>7. Support and your choices</h2>
 <p>If you contact us by email, we receive your email address and whatever you choose to send. We use it to respond and keep it only as long as necessary to handle your request or meet legal obligations. You can contact us to ask for access, correction, or deletion of information you provide. We will handle requests under applicable law.</p>
 <p>If our data practices change, we will update this policy and provide any notice or obtain any consent required by law. Contact YILI CHO (cylcode) at <a href="mailto:cylcode@icloud.com">cylcode@icloud.com</a>.</p>
 </section>
@@ -77,6 +85,7 @@
 <section>
 <h2>2. 臉部資料與使用目的</h2>
 <p>ShoTwo 使用 Apple Vision 和隨 App 提供的 MediaPipe 模型，找出你所選照片中的人臉、估算臉部特徵點，並辨識皮膚區域，以便你選取人物並使用皮膚修飾、臉部調整等功能。分析與編輯都在你的裝置上進行。ShoTwo 不會將照片或臉部分析結果上傳給開發者或第三方，也不會用臉部資料辨識身分、建立個人檔案、投放廣告、追蹤使用者或訓練模型。</p>
+<p>每次開啟 App 後，ShoTwo 會在首次分析人臉前說明臉部資料的用途並徵得你的同意。若取消，所選照片不會匯入或分析。重新開啟 App 後，首次分析前會再次詢問。</p>
 </section>
 <section>
 <h2>3. 儲存、保存與刪除</h2>
@@ -86,13 +95,20 @@
 <section>
 <h2>4. 儲存編輯副本</h2>
 <p>當你選擇儲存時，ShoTwo 可能會要求取得僅新增照片的權限。編輯結果會以新副本儲存，不會覆寫原始照片。若你拒絕授權，仍可編輯，但 ShoTwo 無法將副本存入「照片」。你可以在 iOS 或 iPadOS 的「設定」管理此權限。</p>
+<p>在啟用廣告的版本中，ShoTwo 可能在準備好副本後、寫入相簿前顯示插頁式廣告。如果有顯示廣告，關閉後才會繼續儲存。沒有可用廣告時，App 會直接繼續儲存。廣告期間若切離或關閉 App，這次尚未完成的儲存會取消。</p>
 </section>
 <section>
 <h2>5. MediaPipe 與服務資料</h2>
-<p>ShoTwo 使用 MediaPipe Tasks 在裝置上處理影像。依 Google 官方說明，MediaPipe Tasks API 可能將 API 使用情況及效能指標傳送給 Google，用於維護及改善 SDK。這些指標與你選取的照片及裝置上的臉部分析結果分開處理。詳見 <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks 隱私聲明</a>及 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。ShoTwo 不需註冊帳號、不顯示廣告，也不進行跨 App 追蹤。</p>
+<p>ShoTwo 使用 MediaPipe Tasks 在裝置上處理影像。依 Google 官方說明，MediaPipe Tasks API 可能將 API 使用情況及效能指標傳送給 Google，用於維護及改善 SDK。這些指標與你選取的照片及裝置上的臉部分析結果分開處理。詳見 <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks 隱私聲明</a>及 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。ShoTwo 不需註冊 ShoTwo 帳號。</p>
 </section>
 <section>
-<h2>6. 客服與你的權利</h2>
+<h2>6. 廣告與隱私選擇</h2>
+<p>啟用廣告的版本使用 Google AdMob 和 Google 使用者訊息平台（UMP）。App 已關閉廣告個人化，也不會要求存取 Apple 的廣告識別碼（IDFA）。Google 可能處理 IP 位址、從 IP 推估的概略位置、其他裝置識別碼、廣告曝光與互動、App 互動，以及當機、效能或其他診斷資料。Google 可能直接接收這些資料，用於顯示與衡量廣告、管理隱私選擇、維護服務及防範詐欺。ShoTwo 不會將使用者選取的照片或人臉分析結果傳給廣告或同意管理 SDK。</p>
+<p>適用時，UMP 會顯示隱私訊息。如果「隱私權與廣告」選單中顯示「廣告隱私選項」，你可以從該處重新檢視或更改選擇。你也可從同一選單以電子郵件回報上一則廣告。回報可能包含廣告回應識別碼及你自行提供的資訊。</p>
+<p>詳見 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK 資料揭露</a>及 <a href="https://policies.google.com/technologies/retention">Google 資料保留政策</a>。</p>
+</section>
+<section>
+<h2>7. 客服與你的權利</h2>
 <p>若你主動寄信給我們，我們會收到你的電子郵件地址及你選擇提供的內容，用於回覆及處理請求，並依必要期間或法律要求保存。你可以聯絡我們，請求查閱、更正或刪除你提供的個人資料。我們會依適用法律處理。</p>
 <p>資料處理方式如有變更，我們會更新本政策，並依法提供必要告知或取得同意。開發者 YILI CHO (cylcode) 的聯絡信箱為 <a href="mailto:cylcode@icloud.com">cylcode@icloud.com</a>。</p>
 </section>
@@ -113,6 +129,7 @@
 <section>
 <h2>2. 面部数据与使用目的</h2>
 <p>ShoTwo 使用 Apple Vision 和随 App 提供的 MediaPipe 模型，找出所选照片中的人脸、估算面部特征点，并识别皮肤区域，以便你选择人物并使用皮肤修饰、面部调整等功能。分析与编辑均在你的设备上进行。ShoTwo 不会将照片或面部分析结果上传给开发者或第三方，也不会用面部数据识别身份、建立个人档案、投放广告、跟踪用户或训练模型。</p>
+<p>每次打开 App 后，ShoTwo 会在首次分析人脸前说明面部数据的用途，并征得你的同意。如果取消，所选照片不会导入或分析。重新打开 App 后，首次分析前会再次询问。</p>
 </section>
 <section>
 <h2>3. 存储、保留与删除</h2>
@@ -122,13 +139,20 @@
 <section>
 <h2>4. 保存编辑副本</h2>
 <p>当你选择保存时，ShoTwo 可能会请求仅添加照片的权限。编辑结果会保存为新副本，不会覆盖原始照片。如果你拒绝授权，仍可编辑，但 ShoTwo 无法将副本存入「照片」。你可以在 iOS 或 iPadOS 的「设置」中管理此权限。</p>
+<p>在启用广告的版本中，ShoTwo 可能在准备好副本后、写入相册前展示插页式广告。如果展示了广告，关闭后才会继续保存。没有可用广告时，App 会直接继续保存。如果在广告期间切离或关闭 App，本次尚未完成的保存会取消。</p>
 </section>
 <section>
 <h2>5. MediaPipe 与服务数据</h2>
-<p>ShoTwo 使用 MediaPipe Tasks 在设备上处理图像。根据 Google 官方说明，MediaPipe Tasks API 可能将 API 使用情况和性能指标发送给 Google，用于维护和改进 SDK。这些指标与所选照片和设备上的面部分析结果分开处理。详见 <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks 隐私声明</a>和 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。ShoTwo 无需注册账号、不展示广告，也不进行跨 App 跟踪。</p>
+<p>ShoTwo 使用 MediaPipe Tasks 在设备上处理图像。根据 Google 官方说明，MediaPipe Tasks API 可能将 API 使用情况和性能指标发送给 Google，用于维护和改进 SDK。这些指标与所选照片和设备上的面部分析结果分开处理。详见 <a href="https://developers.google.com/edge/mediapipe/solutions/privacy">MediaPipe Tasks 隐私声明</a>和 <a href="https://policies.google.com/privacy">Google 隐私政策</a>。ShoTwo 无需注册 ShoTwo 账号。</p>
 </section>
 <section>
-<h2>6. 客服与你的权利</h2>
+<h2>6. 广告与隐私选择</h2>
+<p>启用广告的版本使用 Google AdMob 和 Google 用户消息平台（UMP）。App 已关闭广告个性化，也不会请求访问 Apple 的广告标识符（IDFA）。Google 可能处理 IP 地址、通过 IP 推算的大致位置、其他设备标识符、广告展示和互动、App 互动，以及崩溃、性能或其他诊断数据。Google 可能直接接收这些数据，用于展示和衡量广告、管理隐私选择、维护服务和防范欺诈。ShoTwo 不会将用户选取的照片或面部分析结果传给广告或同意管理 SDK。</p>
+<p>适用时，UMP 会显示隐私消息。如果「隐私权与广告」菜单中显示「广告隐私选项」，可以从该处重新查看或更改选择。你也可从同一菜单通过电子邮件举报上一则广告。举报可能包含广告响应标识符和你选择提供的信息。</p>
+<p>详见 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK 数据披露</a>和 <a href="https://policies.google.com/technologies/retention">Google 数据保留政策</a>。</p>
+</section>
+<section>
+<h2>7. 客服与你的权利</h2>
 <p>如果你主动给我们发送邮件，我们会收到你的电子邮箱地址和你选择提供的内容，用于回复和处理请求，并按必要期限或法律要求保留。你可以联系我们，请求查阅、更正或删除你提供的个人信息。我们会依适用法律处理。</p>
 <p>如果数据处理方式发生变化，我们会更新本政策，并依法提供必要通知或取得同意。开发者 YILI CHO (cylcode) 的联系邮箱为 <a href="mailto:cylcode@icloud.com">cylcode@icloud.com</a>。</p>
 </section>
