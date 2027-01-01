@@ -662,16 +662,6 @@
       flex: 1;
     }
 
-    .project-number {
-      font-family: 'Syne', sans-serif;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 8px;
-    }
-
     .project-title {
       font-family: 'Syne', sans-serif;
       font-size: 1.2rem;
@@ -1321,7 +1311,6 @@
     <!--
       PROJECTS
       Add new projects to the projects array in the script below.
-      Project numbers are generated automatically.
     -->
     <section id="projects">
       <div class="section-label reveal">Portfolio</div>
@@ -1434,7 +1423,6 @@
     // PROJECTS DATA
     //
     // Add a new project at the TOP of this array.
-    // Numbers are generated automatically.
     //
     // platform: 'iOS' or 'macOS'
     // linkType: 'product' for a product website.
@@ -1584,7 +1572,6 @@
 
       // Build the complete markup before replacing the fallback.
       const markup = projects.map((project, index) => {
-        const number = String(index + 1).padStart(2, '0');
         const platform = project.platform || 'iOS';
         const safePlatform = escapeHTML(platform);
         const title = escapeHTML(project.title);
@@ -1680,8 +1667,6 @@
             ${thumbnailContainer}
 
             <div class="project-body">
-              <div class="project-number">Project ${number}</div>
-
               <h3 class="project-title" id="project-title-${index}">
                 ${title}
               </h3>
